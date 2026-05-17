@@ -61,12 +61,11 @@ $("#daftarTugas")
     listbaru.append(btnHapus);
     $("#daftarTugas").append(listbaru);
 
-    const warnabaru = document.querySelectorAll("li");
-    warnabaru.forEach((item, index) => {
+    $("#daftarTugas li").each(function (index) {
          if(index % 2 === 0){
-             item.style.color = "black";
+            $(this).css("color", "black");
          } else {
-             item.style.color = "blue";   
+            $(this).css("color", "blue");   
          }
  });
 
