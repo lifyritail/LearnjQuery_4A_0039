@@ -22,15 +22,14 @@ $("#daftarTugas")
 
     listbaru.append(spanbaru);
 
-    let btnStatus = document.createElement("button");
-    btnStatus.innerHTML = "Progress";
-    btnStatus.addEventListener("click", function(){
-    if(btnStatus.innerHTML === "Progress"){
-        btnStatus.innerHTML = "Done";
-        spanbaru.style.textDecoration = "line-through";
+    let btnStatus = $("<button>Progress</button>");
+    btnStatus.click(function () {
+    if($(this).html() === "Progress") {
+        $(this).html("Done");
+        spanbaru.css("text-decoration", "line-through");
     } else {
-        btnStatus.innerHTML = "Progress";
-        spanbaru.style.textDecoration = "none";
+        $(this).html("Progress");
+        spanbaru.css("text-decoration", "none");
     }
 
 });
