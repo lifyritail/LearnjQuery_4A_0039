@@ -49,12 +49,10 @@ $("#daftarTugas")
 
 });
 
-    let btnHapus = document.createElement("button");
-
-    btnHapus.innerHTML = "Hapus";
-    btnHapus.classList.add("hapus");
-    btnHapus.addEventListener("click", function(){
-        listbaru.remove();
+    let btnHapus = $("<button>Hapus</button>");
+    btnHapus.addClass("hapus");
+    btnHapus.click(function () {
+    listbaru.remove();
 
 });
 
