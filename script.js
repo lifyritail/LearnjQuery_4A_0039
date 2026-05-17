@@ -5,7 +5,7 @@ $("#btnTambah")
 $("#daftarTugas")
 });
 
-btnTambah.addEventListener("click", function() {
+$("#btnTambah").click(function () {
 
     let teksTugas = inputTugas.value;
     let tanggalTugas = inputTanggal.value;
