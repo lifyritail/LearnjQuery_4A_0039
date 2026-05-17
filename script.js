@@ -56,10 +56,10 @@ $("#daftarTugas")
 
 });
 
-    listbaru.appendChild(btnStatus);
-    listbaru.appendChild(btnEdit);
-    listbaru.appendChild(btnHapus);
-    daftarTugas.appendChild(listbaru);
+    listbaru.append(btnStatus);
+    listbaru.append(btnEdit);
+    listbaru.append(btnHapus);
+    $("#daftarTugas").append(listbaru);
 
     const warnabaru = document.querySelectorAll("li");
     warnabaru.forEach((item, index) => {
