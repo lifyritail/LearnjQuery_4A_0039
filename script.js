@@ -18,8 +18,7 @@ $("#daftarTugas")
     let listbaru = $("<li></li>");
     let spanbaru = $("<span></span>");
 
-
-    spanbaru.innerHTML = teksTugas + " | " + tanggalTugas;
+    spanbaru.html(teksTugas + " | " + tanggalTugas);
 
     listbaru.appendChild(spanbaru);
 
