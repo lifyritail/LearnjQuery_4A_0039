@@ -20,7 +20,7 @@ $("#daftarTugas")
 
     spanbaru.html(teksTugas + " | " + tanggalTugas);
 
-    listbaru.appendChild(spanbaru);
+    listbaru.append(spanbaru);
 
     let btnStatus = document.createElement("button");
     btnStatus.innerHTML = "Progress";
