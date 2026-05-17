@@ -5,10 +5,10 @@ $("#btnTambah")
 $("#daftarTugas")
 });
 
-$("#btnTambah").click(function () {
+    $("#btnTambah").click(function () {
 
-    let teksTugas = inputTugas.value;
-    let tanggalTugas = inputTanggal.value;
+    let teksTugas = $("#inputTugas").val();
+    let tanggalTugas = $("#inputTanggal").val();
 
     if(teksTugas === "" || tanggalTugas === ""){
         alert("Masukkan Data Terlebih Dahulu!");
