@@ -62,14 +62,14 @@ $("#daftarTugas")
     $("#daftarTugas").append(listbaru);
 
     $("#daftarTugas li").each(function (index) {
-         if(index % 2 === 0){
+        if(index % 2 === 0){
             $(this).css("color", "black");
-         } else {
+        } else {
             $(this).css("color", "blue");   
-         }
+        }
  });
 
-    inputTugas.value = "";
-    inputTanggal.value = "";
+    $("#inputTugas").val("");
+    $("#inputTanggal").val("");
 
 });
