@@ -15,8 +15,8 @@ $("#daftarTugas")
         return;
     }
 
-    let listbaru = document.createElement("li");
-    let spanbaru = document.createElement("span");
+    let listbaru = $("<li></li>");
+    let spanbaru = $("<span></span>");
 
 
     spanbaru.innerHTML = teksTugas + " | " + tanggalTugas;
