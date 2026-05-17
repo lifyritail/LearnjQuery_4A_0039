@@ -34,20 +34,17 @@ $("#daftarTugas")
 
 });
 
-    let btnEdit = document.createElement("button");
-    btnEdit.innerHTML = "Edit";
-    btnEdit.addEventListener("click", function(){
+    let btnEdit = $("<button>Edit</button>");
+    btnEdit.click(function () {
 
     let editTugas = prompt("Edit tugas :", teksTugas);
-
     let editTanggal = prompt("Edit tanggal :", tanggalTugas);
 
     if(editTugas !== null && editTugas !== "" &&
         editTanggal !== null && editTanggal !== ""){
         teksTugas = editTugas;
         tanggalTugas = editTanggal;
-
-        spanbaru.innerHTML = teksTugas + " | " + tanggalTugas;
+        spanbaru.html(teksTugas + " | " + tanggalTugas);
     }
 
 });
